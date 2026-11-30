@@ -160,7 +160,7 @@ img, video { display: block; }
   padding: clamp(96px, 14vh, 150px) var(--gut) clamp(80px, 12vh, 140px);
 }
 .ix-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-bottom: clamp(32px, 5vh, 56px); }
-.ix-head h2 { font-family: var(--display); font-weight: 500; font-size: clamp(44px, 7.4vw, 136px); line-height: .9; letter-spacing: -.05em; }
+.ix-head h1 { font-family: var(--display); font-weight: 500; font-size: clamp(44px, 7.4vw, 136px); line-height: .9; letter-spacing: -.05em; }
 .ix-count { font-size: .26em; letter-spacing: 0; vertical-align: top; margin-left: .3em; position: relative; top: .3em; opacity: .5; }
 .ix-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .ix-filters button {

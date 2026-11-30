@@ -19,7 +19,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Dela+Gothic+One&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="film.css?v=28">
+  <link rel="stylesheet" href="film.css?v=29">
+  <link rel="stylesheet" href="pricing.css?v=2">
   <link rel="stylesheet" href="case.css?v=1">
   <link rel="stylesheet" href="penka.css?v=2">
 </head>
@@ -29,6 +30,7 @@
     <nav class="hd-nav">
       <a href="#index">Все работы</a>
       <a href="#film">Избранное</a>
+      <a href="#pricing">Стоимость</a>
       <a href="#contact">Контакт</a>
     </nav>
     <a class="hd-tg" data-tg>Telegram</a>
@@ -38,43 +40,31 @@
     <section class="index" id="index">
       <i class="anchor" id="works" aria-hidden="true"></i>
       <div class="ix-head">
-        <h2>Все работы<sup class="ix-count"></sup></h2>
+        <h1>Все работы<sup class="ix-count"></sup></h1>
         <div class="ix-filters" role="tablist" aria-label="Фильтр по услугам"></div>
       </div>
       <ol class="ix-list"></ol>
     </section>
 
-    <div class="stack">
-      <section class="hero layer" id="top" aria-label="Шоурил">
-        <div class="layer-in">
-          <div class="hero-media"></div>
-          <div class="hero-shade"></div>
-          <div class="hero-bottom">
-            <div>
-              <p class="status"><i></i><span data-site="status">Принимаю заказы</span></p>
-              <h1 data-site="headline">Дизайн, после которого бизнес выглядит дороже</h1>
-            </div>
-            <div class="hero-now">
-              <p class="hero-label">Сейчас в кадре</p>
-              <a class="hero-title" href="#"></a>
-              <div class="hero-bars"></div>
-            </div>
-          </div>
-        </div>
-      </section>
+    <section class="featured" id="film" aria-labelledby="featured-title">
+      <div class="featured-heading"><h2 id="featured-title">Избранное</h2><p>Три работы крупнее.<br>Подробности — внутри кейсов.</p></div>
+      <div class="featured-grid"></div>
+    </section>
 
-      <section class="stage" id="film" aria-label="Избранные работы">
-        <div class="stage-pin"><div class="stage-in"></div></div>
-      </section>
-
-    </div>
-
-    <section class="contact" id="contact">
+    <section class="site-pricing" id="pricing" aria-labelledby="pricing-title">
+      <i class="anchor" id="contact" aria-hidden="true"></i>
       <i class="anchor" id="services" aria-hidden="true"></i>
-      <p class="ct-kicker">Что делаю</p>
-      <p class="ct-services">Логотипы и айдентика, соцсети, карусели для экспертов, презентации, полиграфия, моушен и сайты. Беру и точечные задачи, и упаковку бренда целиком.</p>
-      <h2>Есть задача?<br>Напишите.</h2>
-      <a class="ct-btn" data-tg></a>
+      <div class="pr-overview">
+        <div class="pr-heading"><p class="pr-label">Разработка сайтов · стоимость</p><h2 id="pricing-title"></h2><p class="pr-intro"></p></div>
+        <a class="pr-project" href="#torq-site">
+          <img src="works/torq-site/cover.jpg?v=avtotoki-1" alt="" width="640" height="480" loading="lazy">
+          <span><span class="pr-label">Пример разработки</span><strong>Avtotoki <span aria-hidden="true">↗</span></strong><span>Подбор автомобиля, калькуляторы, заявки и админка.</span></span>
+        </a>
+      </div>
+      <div class="pr-offer">
+        <div class="pr-packages" aria-label="Варианты разработки"></div>
+        <div class="pr-footer"><p class="pr-note"></p><details class="pr-terms"><summary>Как работаем</summary><div class="pr-terms-body"></div></details><a class="pr-discuss" data-tg>Обсудить мой сайт <span aria-hidden="true">↗</span></a></div>
+      </div>
     </section>
   </main>
 
@@ -129,9 +119,10 @@
     <p class="sv-note" hidden></p>
   </dialog>
 
-  <script src="data.js?v=4"></script>
+  <script src="data.js?v=5"></script>
+  <script src="pricing.js?v=1"></script>
   <script src="penka.js?v=2"></script>
   <script src="app.js?v=2"></script>
-  <script src="film.js?v=29"></script>
+  <script src="film.js?v=31"></script>
 </body>
 </html>
